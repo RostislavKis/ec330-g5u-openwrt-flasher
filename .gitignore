@@ -1,0 +1,18 @@
+# Прошивки — скачиваются отдельно с downloads.openwrt.org
+firmware/
+
+# Временные скрипты, генерируемые GUI
+temp_breed_script.py
+temp_manual_script.py
+
+# Python кэш
+__pycache__/
+*.pyc
+
+# Логи
+logs/
+
+# Портативный Python (скачивается launcher.bat автоматически)
+python/
+python-standalone.tar.gz
+get-pip.py
