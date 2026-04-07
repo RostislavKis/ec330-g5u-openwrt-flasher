@@ -1,5 +1,5 @@
-# Прошивки — скачиваются отдельно с downloads.openwrt.org
-firmware/
+# NAND-бэкап — слишком большой для GitHub (128 МБ)
+firmware/full.bin
 
 # Временные скрипты, генерируемые GUI
 temp_breed_script.py
