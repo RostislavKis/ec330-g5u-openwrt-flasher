@@ -1,6 +1,9 @@
 # NAND-бэкап — слишком большой для GitHub (128 МБ)
 firmware/full.bin
 
+# Claude Code internal state
+.claude/
+
 # Временные скрипты, генерируемые GUI
 temp_breed_script.py
 temp_manual_script.py
